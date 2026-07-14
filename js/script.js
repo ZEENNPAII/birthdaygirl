@@ -11,6 +11,19 @@ if (c != null) {
     document.getElementById("nae").innerHTML = c;
 }
 $(".main").fadeOut(1);
+
+var photoIndex = 0;
+var photoImages = ["img/1.jpg", "img/2.jpg", "img/3.jpg", "img/4.jpg", "img/5.jpg", "img/6.jpg", "img/7.jpg", "img/8.jpg"];
+var photoElement = document.getElementById("birthday-photo");
+
+function rotateBirthdayPhoto() {
+    if (!photoElement) return;
+    photoIndex = (photoIndex + 1) % photoImages.length;
+    photoElement.src = photoImages[photoIndex];
+}
+
+setInterval(rotateBirthdayPhoto, 2000);
+
 $('#play').click(function () {
     $(".loader").fadeOut(1500);
     $(".main").fadeIn("slow");

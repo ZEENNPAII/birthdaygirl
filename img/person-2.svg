@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300">
+  <rect width="400" height="300" rx="24" fill="#dff3ff"/>
+  <circle cx="200" cy="118" r="64" fill="#4b7fb3"/>
+  <path d="M120 266c18-62 62-95 80-95s62 33 80 95" fill="#2f4f6f"/>
+  <text x="200" y="280" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" fill="#2f4f6f">Photo 2</text>
+</svg>
